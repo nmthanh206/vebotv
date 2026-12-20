@@ -43,3 +43,5 @@ https://s6.kkphimplayer6.com/20260320/02bq9QLy/3500kb/hls/index.m3u8
 https://s6.kkphimplayer6.com/20260305/IkUyujRw/index.m3u8
 #EXTINF:-1, Được ăn cả ngã về không
 https://s4.phim1280.tv/20240921/LZtzK7x3/index.m3u8
+#EXTINF:-1, Advengers: Endgame
+https://s2.phim1280.tv/20231019/3g1f5kg4/index.m3u8
