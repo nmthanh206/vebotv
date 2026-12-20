@@ -1,12 +1,14 @@
 #EXTM3U
 
 #EXTGRP:xoilac
-#EXTINF:-1 group-title="xoilac",chelsea-vs-manchester-united-luc-1930-ngay-31-10-2026 - HD ROY
-https://live2.jorvakstreamcache.com/live/channel1.flv|Referer=https://xoilac.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
-#EXTINF:-1 group-title="xoilac",chelsea-vs-manchester-united-luc-1930-ngay-31-10-2026 - HD NICK
-https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=3b7c7a25029772e5169da775c0eb5ffc&wsABSTime=1793494325|Referer=https://xoilac.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false
-#EXTINF:-1 group-title="xoilac",chelsea-vs-manchester-united-luc-1930-ngay-31-10-2026 - HD BRADY
-https://live2.jorvakstreamcache.com/live/channel15.flv|Referer=https://xoilac.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false
+#EXTINF:-1 group-title="xoilac",arsenal-vs-manchester-united-luc-2330-ngay-20-12-2026 - HD ROY
+https://live3979.zundrixmediapipeline.com/live/channel1.flv|Referer=https://xoilac.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
+#EXTINF:-1 group-title="xoilac",arsenal-vs-manchester-united-luc-2330-ngay-20-12-2026 - HD NICK
+https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=1e5d70a3df93cb6737914e9e427f6684&wsABSTime=1797828227|Referer=https://xoilac.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false
+#EXTINF:-1 group-title="xoilac",arsenal-vs-manchester-united-luc-2330-ngay-20-12-2026 - HD RIO
+https://live3979.zundrixmediapipeline.com/live/channel16.flv|Referer=https://xoilac.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false
+#EXTINF:-1 group-title="xoilac",arsenal-vs-manchester-united-luc-2330-ngay-20-12-2026 - HD BRADY
+https://live1.quickscoreboardz.com/live/channel15.flv?wsSecret=11fbdd1a910451c106632aa1cc697246&wsABSTime=1797828232|Referer=https://xoilac.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false
 
 #EXTGRP:video
 #EXTINF:-1 group-title="video" tvg-logo="https://cdn.xoilaczbp.tv/2026/09/10-KH%C3%93-300x223.png",Full Match: Chicago Fire vs Inter Miami (07:40 – 10/09)
@@ -33,4 +35,8 @@ https://video.apisportpulse.com/2026/09/09/23xmvkh6e16wqg8-roy.mp4
 https://video.apisportpulse.com/2026/09/09/6ypq3nhv2yn9md7-nick.mp4
 #EXTINF:-1 group-title="video" tvg-logo="https://cdn.xoilaczbp.tv/2026/09/Dortmund--300x196.png",Full Match: Dortmund vs Villarreal (02:00 – 09/09)
 https://video.apisportpulse.com/2026/09/09/2y8m4zh52yp9ql0-brady.mp4
+
+#EXTGRP:live
+#EXTINF:-1 group-title="live",1
+https://live3979.zundrixmediapipeline.com/live/channel1.flv|Referer=https://xoilac.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
 
