@@ -46,4 +46,4 @@ https://s4.phim1280.tv/20240921/LZtzK7x3/index.m3u8
 #EXTINF:-1, Advengers: Endgame
 https://s2.phim1280.tv/20231019/3g1f5kg4/index.m3u8
 #EXTINF:-1, Advengers: Endgame
-https://v6.streamvsmov.com/stream/3c499dca-dbf3-44e2-9317-7b69d6af6147/master.m3u8
+https://a.kvp1202.com/20261214/RgCLDPgI/3500kb/hls/index.m3u8
