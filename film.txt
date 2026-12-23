@@ -47,3 +47,5 @@ https://s4.phim1280.tv/20240921/LZtzK7x3/index.m3u8
 https://s2.phim1280.tv/20231019/3g1f5kg4/index.m3u8
 #EXTINF:-1, Advengers: Endgame
 https://a.kvp1202.com/20261214/RgCLDPgI/3500kb/hls/index.m3u8
+#EXTINF:-1, Spider-Man: No Way Home
+https://s2.phim1280.tv/20231019/srWIubxJ/3000kb/hls/index.m3u8
